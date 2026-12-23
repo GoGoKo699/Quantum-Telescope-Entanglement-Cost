@@ -75,7 +75,7 @@ If $`\beta=1`$, equality in Cauchy–Schwarz forces $`Cu=u`$. Following the [Maa
 \le M^{-t/2}\|u\|_{2/(1+t)} .
 ```
 
-Set $`a(t)=\log_2\|u\|_{2/(1+t)}`$. Differentiating $`a(t)=\tfrac{1+t}{2}\log_2\sum_i\lambda_i^{1/(1+t)}`$ gives $`a'(0)=H(\lambda)/2`$. Since $`a(t)-a(-t)\ge \tfrac t2\log_2 M`$, the first perfect-bias bound follows.
+Write the base-two logarithm of the norm on the right as a function of the Schmidt probabilities. Differentiating $`a(t)=\tfrac{1+t}{2}\log_2\sum_i\lambda_i^{1/(1+t)}`$ gives $`a'(0)=H(\lambda)/2`$. Since $`a(t)-a(-t)\ge \tfrac t2\log_2 M`$, the first perfect-bias bound follows.
 
 ### A bound uniform in the Schmidt rank
 
