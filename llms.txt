@@ -1,0 +1,22 @@
+# Quantum Telescope Entanglement Cost
+
+> Two distant memories share a pair. How many arrival bins can they distinguish without learning the occupied arm?
+
+## Read by question
+
+- [Result and example](README.md) gives Bell-pair counts and the two distinct input promises.
+- [Scientific overview](science/README.md) gives the dependency order and maps the rank and entropy theorems.
+- [Model](science/model.md) specifies vacuum, the time register, the path reference, one-way output at Bob, the shared phase convention and the sign ensemble.
+- [Receiver](science/receiver.md) derives local instruments, normalization of each transcript and the corrected isometry. Its communication cost includes both Bell outcomes.
+- [Discrimination](science/bias.md) proves the exact sign biases, the one-way shift construction and interval filter. The filter loses path fidelity.
+- [Vacuum](science/vacuum.md) gives the rank recursion, separable bound, exact result for a power of four in Bell pairs, and exact one-way rank.
+- [Entropy](science/entropy.md) treats finite shared states and initial entanglement of formation. The limiting law is for fixed sign bias as bin count grows. It does not price time recovery at nonzero error.
+
+## Study and verification
+
+- [Learning bridge](learning/README.md) connects Watrous to the receiver and its converse.
+- [Milestones](learning/MILESTONES.md) gives the full 30-step conceptual route.
+- [Prior work](references/README.md) and [bibliography](references/sources.bib) distinguish the clock game's no-communication assumption and state merging's asymptotic regime.
+- [Reproduction](verification/README.md) gives dependencies, commands and tested scopes.
+
+The 1,024-bin examples assume either a guaranteed photon or a separate empty outcome. State which promise is used. Coherent control and memory are available locally. No claim covers multiple photons, realistic loss or general optical implementation cost.
