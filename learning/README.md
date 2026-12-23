@@ -10,10 +10,10 @@ The single starting text is John Watrous, [*The Theory of Quantum Information*](
 
 | Start here | Translate into the telescope experiment |
 | --- | --- |
-| [`6.3.1, Scenario 6.46, p. 50](https://cs.uwaterloo.ca/~watrous/TQI/TQI.6.pdf#page=50) | The shared registers X and Y become the two resource halves. The input Z becomes one time digit. Here the direction depends on a quantum path. |
-| [`6.1.3, p. 23](https://cs.uwaterloo.ca/~watrous/TQI/TQI.6.pdf#page=23) | A refined local transcript gives a product effect. Group transcripts by the reported sign to obtain a separable measurement. |
+| [§6.3.1, Scenario 6.46, p. 50](https://cs.uwaterloo.ca/~watrous/TQI/TQI.6.pdf#page=50) | The shared registers X and Y become the two resource halves. The input Z becomes one time digit. Here the direction depends on a quantum path. |
+| [§6.1.3, p. 23](https://cs.uwaterloo.ca/~watrous/TQI/TQI.6.pdf#page=23) | A refined local transcript gives a product effect. Group transcripts by the reported sign to obtain a separable measurement. |
 | [Definition 6.39, p. 44](https://cs.uwaterloo.ca/~watrous/TQI/TQI.6.pdf#page=44) | Transpose the whole of Bob's side, including his resource. Product effects remain positive. An entangled input need not. |
-| [`3.1.1, Theorem 3.4, p. 5](https://cs.uwaterloo.ca/~watrous/TQI/TQI.3.pdf#page=5) | The equally likely states are mixtures over a hidden time. After Alice's message, retain the outcome probabilities in Bob's two subnormalized states. |
+| [§3.1.1, Theorem 3.4, p. 5](https://cs.uwaterloo.ca/~watrous/TQI/TQI.3.pdf#page=5) | The equally likely states are mixtures over a hidden time. After Alice's message, retain the outcome probabilities in Bob's two subnormalized states. |
 
 ## 1. Keep the direction out of the record
 
