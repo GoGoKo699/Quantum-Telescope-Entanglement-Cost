@@ -2,7 +2,7 @@
 
 Two telescopes share a clock. They want a timestamp and a quantum memory in which the two possible paths of a photon can still interfere. What must they share before the light arrives?
 
-The first ten questions connect the physical signal to the rules for measuring it at a distance. The next twenty follow the receiver and the proofs of its cost. This part takes more space because changing the direction of communication, the measure of entanglement or the promise of a photon changes the answer.
+The first ten questions connect the physical signal to the rules for measuring it at a distance. The next twenty follow the receiver and the proofs of its cost. M08, M18, M21, M23 and M30 also trace what changes when the stations estimate one visibility across many blocks. A pair that would cover only one of two separate measurements can help with both.
 
 The background draws on John Watrous, [*The Theory of Quantum Information*](https://cs.uwaterloo.ca/~watrous/TQI/) (Cambridge University Press, 2018). Links to the scientific account lead to the assumptions and derivations specific to the telescopes.
 
@@ -39,6 +39,8 @@ With the pair and communication in M04–M05, a Bell measurement supplies the la
 ### M08 How should a sign decision be scored?
 
 Use M03 and M05 to define the [fair sign test with a hidden uniform bin](../science/model.md#what-must-survive). Bias β equals twice the probability of a correct answer minus one, counting every trial. [Watrous §3.1.1, Theorem 3.4](https://cs.uwaterloo.ca/~watrous/TQI/TQI.3.pdf#page=5) connects Bob’s best decision to the trace norm of a state difference.
+
+Now vary the probability of a plus sign slightly around one half. The [visibility experiment](../science/fisher.md) asks how sensitively Bob’s record responds to the common sign mean. For a single block at zero mean, take the conditional mean of the sign given each possible record. The best decision based on those records has bias equal to the average **absolute value** of that mean. Fisher information averages its **square**. Explain why outcomes of different reliability can matter even when they favor the same guess.
 
 ### M09 What restriction survives any exchange of classical messages?
 
@@ -82,6 +84,8 @@ Use M13 or M16 on a [cyclic interval of d bins](../science/bias.md#exact-biases-
 
 Match M14–M15 with M17 to obtain the [two exact bias laws](../science/bias.md#exact-sign-discrimination), each capped at one. For four bins and one Bell pair, a reply raises bias from 1/√2 to one. At certainty the separate constructions in M13 and M16 also certify the timing costs.
 
+Keep the one-way rule and use two independent four-bin blocks with the common mean from M08. Giving the pair to one block yields at most 2/3 + 2/5 = 16/15 total Fisher information at zero. In the [joint receiver](../science/fisher.md), trace how the words 11 and 12 both benefit from extra weight on first bin 1. Its 353/315 total rules out a bound based on splitting the pairs between blocks. The [control with words 11 and 22](../verification/finite_visibility.py) tests that explanation.
+
 ### M19 Can many tiny Schmidt weights buy perfect discrimination cheaply?
 
 Return to M04 and extend M14 to a [matrix acting on the square roots of the weights](../science/entropy.md#two-way-converse). Perfect bias forces this vector to be fixed. [Norm interpolation](../science/entropy.md#perfect-bias) then gives at least ½ log₂ M ebits even with two-way messages. Equality is attained for square M.
@@ -94,6 +98,8 @@ When M19 no longer guarantees a fixed vector, [split the weights at complementar
 
 Repeat M15 with [rows weighted by the resource amplitudes](../science/entropy.md#one-way-converse). At certainty, equal singular values force every Schmidt weight to be at most 1/M. At lower bias, splitting the rows as in M20 bounds what the small weights can contribute to Bob’s decision.
 
+M18 calls for a different bound when several blocks share a register. Each change of one path contributes to the sensitivity. Charging the full memory to each change would count the same resource repeatedly. Use [Watrous, Chapter 5, Eq. (5.185)](https://cs.uwaterloo.ca/~watrous/TQI/TQI.5.pdf) to relate the separate conditional entropies of the bin labels to their joint conditional entropy. The [collective bound](../science/fisher.md) uses one reference register for all labels in each occupation pattern.
+
 ### M22 How can two-way messages exploit unequal weights?
 
 To approach M20, give one label weight 1 − p and spread p over M others. The [local parity measurements](../science/entropy.md#two-way-construction) reveal who should send the correction while retaining two interfering alternatives. Their amplitudes yield bias 2√(p(1 − p)).
@@ -101,6 +107,8 @@ To approach M20, give one label weight 1 − p and spread p over M others. The [
 ### M23 How can Alice reach the one-way entropy rate?
 
 Combine M08 and M21 with a [Fourier measurement carrying a common phase pattern](../science/entropy.md#one-way-construction). Mixing a point mass with a uniform weight distribution in proportion p gives bias at least √p. Taking p = b² reaches the leading cost for target bias b.
+
+For visibility, follow [Alice’s packing of the retained labels](../science/fisher.md). The number of slots is fixed by the Bell budget. On success Bob can infer Alice’s occupied positions coherently from his own registers and her loss flags. As in M16, he can correct the phase from an erasure measurement without reading the path. Explain why overflow must still count when computing information per input block.
 
 ### M24 Do mixed resources change either leading cost?
 
@@ -128,4 +136,6 @@ For M = 4ʳ, M28 excludes the r pairs sufficient in M13. An [extra pair checks o
 
 ### M30 Which cost applies to an interferometer?
 
-Start with the [physical record and input promise](../science/model.md#why-a-time-record-matters-to-an-interferometer). M18 gives exact rank costs for timing and signs with maximally entangled pairs. M24 gives [entropy rates for signs](../science/entropy.md#model-and-results). M25–M29 bound [timing with vacuum](../science/vacuum.md#when-the-block-can-be-empty). The [remaining questions](../science/README.md#what-changes-with-the-resource-measure) concern general ranks with vacuum and perfect two-way entropy costs for nonsquare M. These single-block results assume coherent storage and ideal local control. Loss, multiple photons and the cost of a shared phase reference lie outside the model.
+Start with the [physical record and input promise](../science/model.md#why-a-time-record-matters-to-an-interferometer). M18 gives exact rank costs for perfect timing and sign decisions with maximally entangled pairs. M24 gives [entropy rates for signs](../science/entropy.md#model-and-results). M25–M29 bound [timing with vacuum](../science/vacuum.md#when-the-block-can-be-empty). The [remaining timing and sign questions](../science/README.md#what-changes-with-the-resource-measure) concern general ranks with vacuum and perfect two-way entropy costs for nonsquare M.
+
+If the target is a common real visibility near zero, combine M18, M21 and M23. Let L independent one-photon blocks and the bin count M both grow. When the number of Bell pairs divided by L log₂ M tends to r, the [optimal one-way Fisher information per block](../science/fisher.md) tends to **min(1, 4r/(1 + 2r))**. At r = 1/8 this gives 2/5, compared with 1/8 for fixed separate assignments. Explain why matching the full information rate at r = 1/2 still leaves the cost of a perfect timestamp unchanged. The idealized results assume coherent storage and local control. Optical loss, multiple photons and the cost of a shared phase reference lie outside the model.

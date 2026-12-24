@@ -4,6 +4,12 @@
 
 Split the time label into two digits. The station that received the photon keeps one digit and teleports the other. Both stations run a coherent local operation so the messages reveal no information about the direction. The [receiver proof](science/receiver.md) shows why the path state survives for every message pair, even when entangled with another system.
 
+## What if only the average sign matters?
+
+With two independent four-bin photons and one shared Bell pair, the [joint receiver](science/fisher.md) gives **353/315** total Fisher information about a common sign mean at zero. Giving the pair to one photon and reading the other separately gives at most **16/15**.
+
+The companion project [Stellar Visibility Entanglement Cost](https://github.com/GoGoKo699/Stellar-Visibility-Entanglement-Cost) uses the one-way measurement formula derived here to [price a common visibility across many promised blocks](https://github.com/GoGoKo699/Stellar-Visibility-Entanglement-Cost/blob/18000309335a2c7f3245576a9f35f54acb0b790f/science/one-way.md). When the number of bins equals the block count, a total of $`\lfloor L\log_2 L/8\rfloor`$ Bell pairs over $`L`$ blocks gives **2/5** of the full information in the limit. The analysis there also shows what return messages can buy.
+
 ## The cost of a timestamp
 
 The table gives the **minimum number of shared Bell pairs**. In the one-way case Bob receives the time record. With two-way messages both stations can recover it. In both cases the quantum path survives.
@@ -45,6 +51,7 @@ python -m pip install -r verification/requirements.txt
 python verification/timing.py
 python verification/sign.py
 python verification/entropy.py
+python verification/finite_visibility.py
 ```
 
 ## Purpose and contact

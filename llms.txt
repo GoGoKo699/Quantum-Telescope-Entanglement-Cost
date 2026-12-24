@@ -11,6 +11,7 @@
 - [Discrimination](science/bias.md) proves the exact sign biases, the one-way shift construction and interval filter. The filter loses path fidelity.
 - [Vacuum](science/vacuum.md) gives the rank recursion, separable bound, exact result for a power of four in Bell pairs, and exact one-way rank.
 - [Entropy](science/entropy.md) treats finite shared states and initial entanglement of formation. The limiting law is for fixed sign bias as bin count grows. It does not price time recovery at nonzero error.
+- [Common visibility](science/fisher.md) derives the one-way Fisher formula at zero, the fixed separate optimum and the qubit witness. The companion proof treats the growing-block rate.
 
 ## Study and verification
 
