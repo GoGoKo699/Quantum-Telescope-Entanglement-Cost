@@ -15,6 +15,10 @@ Local detection determines when a photon arrived. It also leaves a record of **w
  \quad\text{and}\quad b^2 .
 ```
 
+## Estimating a common mean
+
+[The many-block calculation](fisher.md) replaces a binary sign decision by local Fisher information. It derives the one-way measurement formula, shows how to share one qubit across two blocks and connects the result to a sharp collective bound. The input has exactly one photon in each block. The time and path may both be consumed.
+
 ## What changes with the resource measure?
 
 Perfect timing also costs at least $`\tfrac12\log_2 M`$ entropy bits, since it would solve the sign test. The square-grid receiver meets this bound for square $`M`$. With one-way messages the threshold is exactly $`\log_2 M`$ for every $`M`$ under the one-photon promise.

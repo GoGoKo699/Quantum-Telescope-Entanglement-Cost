@@ -10,6 +10,10 @@
 
 [Stas and colleagues](https://arxiv.org/abs/2509.09464v2) demonstrate remote heralding and phase readout with networked quantum memories. [Zhang and Jennewein](https://arxiv.org/abs/2501.16670) treat optical reference constraints and superselection. These make the cost of an actual receiver more than a count of shared pairs. Our [model](../science/model.md) assumes coherent local control, capture and phase calibration. The same distinction applies to [Weak-Light Loss Readout](https://github.com/GoGoKo699/Weak-Light-Loss-Readout), which accounts for loss in a fixed-number reference for a single slot.
 
+## A common visibility
+
+[Stellar Visibility Entanglement Cost](https://github.com/GoGoKo699/Stellar-Visibility-Entanglement-Cost/blob/037f8c91791a20e44cb245be02761bb414db08fd/science/one-way.md) applies the [one-way Fisher formula](../science/fisher.md) to a common sign mean. Its [entropy argument](https://github.com/GoGoKo699/Stellar-Visibility-Entanglement-Cost/blob/037f8c91791a20e44cb245be02761bb414db08fd/science/entropy-bound.md) and [interactive clock](https://github.com/GoGoKo699/Stellar-Visibility-Entanglement-Cost/blob/037f8c91791a20e44cb245be02761bb414db08fd/science/one-way.md#an-interactive-benchmark-on-the-same-input) compare communication directions on the same promised inputs. The thermal-light result in that project separately treats random occupation and uniform estimation risk. For the optical motivation see [Tsang](https://arxiv.org/abs/1108.1829).
+
 ## Mathematical ingredients
 
 - [Bennett et al.](https://doi.org/10.1103/PhysRevLett.70.1895) supply teleportation. The time receiver has to keep the direction of teleportation coherent in every classical transcript.
