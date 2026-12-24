@@ -8,7 +8,7 @@ Split the time label into two digits. The station that received the photon keeps
 
 With two independent four-bin photons and one shared Bell pair, the [joint receiver](science/fisher.md) gives **353/315** total Fisher information about a common sign mean at zero. Giving the pair to one photon and reading the other separately gives at most **16/15**.
 
-The companion project [Stellar Visibility Entanglement Cost](https://github.com/GoGoKo699/Stellar-Visibility-Entanglement-Cost) uses the one-way measurement formula derived here to [price a common visibility across many promised blocks](https://github.com/GoGoKo699/Stellar-Visibility-Entanglement-Cost/blob/037f8c91791a20e44cb245be02761bb414db08fd/science/one-way.md). When the number of bins equals the block count, a total of $`\lfloor L\log_2 L/8\rfloor`$ Bell pairs over $`L`$ blocks gives **2/5** of the full information in the limit. The analysis there also shows what return messages can buy.
+The companion project [Stellar Visibility Entanglement Cost](https://github.com/GoGoKo699/Stellar-Visibility-Entanglement-Cost) uses the one-way measurement formula derived here to [price a common visibility across many promised blocks](https://github.com/GoGoKo699/Stellar-Visibility-Entanglement-Cost/blob/18000309335a2c7f3245576a9f35f54acb0b790f/science/one-way.md). When the number of bins equals the block count, a total of $`\lfloor L\log_2 L/8\rfloor`$ Bell pairs over $`L`$ blocks gives **2/5** of the full information in the limit. The analysis there also shows what return messages can buy.
 
 ## The cost of a timestamp
 

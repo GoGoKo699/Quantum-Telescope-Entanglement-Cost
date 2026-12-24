@@ -12,7 +12,7 @@
 
 ## A common visibility
 
-[Stellar Visibility Entanglement Cost](https://github.com/GoGoKo699/Stellar-Visibility-Entanglement-Cost/blob/037f8c91791a20e44cb245be02761bb414db08fd/science/one-way.md) applies the [one-way Fisher formula](../science/fisher.md) to a common sign mean. Its [entropy argument](https://github.com/GoGoKo699/Stellar-Visibility-Entanglement-Cost/blob/037f8c91791a20e44cb245be02761bb414db08fd/science/entropy-bound.md) and [interactive clock](https://github.com/GoGoKo699/Stellar-Visibility-Entanglement-Cost/blob/037f8c91791a20e44cb245be02761bb414db08fd/science/one-way.md#an-interactive-benchmark-on-the-same-input) compare communication directions on the same promised inputs. The thermal-light result in that project separately treats random occupation and uniform estimation risk. For the optical motivation see [Tsang](https://arxiv.org/abs/1108.1829).
+[Stellar Visibility Entanglement Cost](https://github.com/GoGoKo699/Stellar-Visibility-Entanglement-Cost/blob/18000309335a2c7f3245576a9f35f54acb0b790f/science/one-way.md) applies the [one-way Fisher formula](../science/fisher.md) to a common sign mean. Its [entropy argument](https://github.com/GoGoKo699/Stellar-Visibility-Entanglement-Cost/blob/18000309335a2c7f3245576a9f35f54acb0b790f/science/entropy-bound.md) and [interactive clock](https://github.com/GoGoKo699/Stellar-Visibility-Entanglement-Cost/blob/18000309335a2c7f3245576a9f35f54acb0b790f/science/one-way.md#an-interactive-benchmark-on-the-same-input) compare communication directions on the same promised inputs. The thermal-light result in that project separately treats random occupation and uniform estimation risk. For the optical motivation see [Tsang](https://arxiv.org/abs/1108.1829).
 
 ## Mathematical ingredients
 
